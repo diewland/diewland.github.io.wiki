@@ -1,5 +1,5 @@
 * miracast ( Wi-Fi Alliance ) - [youtube](https://www.youtube.com/watch?v=6F_wyyZg5sI)
-  * clone mobile screen ( with sound ) to television
+  * mirror device screen to TV
   * Wi-Fi Direct, connect peer to peer WITHOUT home wifi network
   * industry-wide standard
   * source devices
