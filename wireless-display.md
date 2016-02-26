@@ -2,14 +2,14 @@
   * clone mobile screen ( with sound ) to television
   * Wi-Fi Direct, connect peer to peer WITHOUT home wifi network
   * industry-wide standard
-  * source tier
+  * source devices
     * Windows 8.1+
     * android 4.2+
       * LG --> SmartShare
       * Samsung --> AllShare Cast
       * Sony --> Screen mirroring
       * Panasonic --> Display mirroring
-  * display tier
+  * display devices
       * TV ( bundle miracast )
       * streaming stick
         * Roku Streaming Stick ( 49.9 $ ) - [link](https://www.roku.com/products/streaming-stick)
