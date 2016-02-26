@@ -11,7 +11,7 @@
 * airplay ( apple )
   * iOS device/Mac --> Apple TV
   * support mirror mode
-  * same network / peer to peer
+  * make connection via same network / peer to peer
 
 * chromecast ( google )
 
