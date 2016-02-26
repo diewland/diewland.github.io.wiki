@@ -10,19 +10,25 @@
       * Sony --> Screen mirroring
       * Panasonic --> Display mirroring
   * display devices
-      * TV ( bundle miracast )
+      * TV ( bundled miracast )
       * streaming stick
-        * Roku Streaming Stick ( 49.9 $ ) - [link](https://www.roku.com/products/streaming-stick)
-        * Microsoft Wireless Display Adapter ( 59.9 $ ) - [link](https://www.microsoft.com/accessories/en-us/products/adapters/microsoft-wireless-display-adapter/cg4-00001)
+        * Roku Streaming Stick ( $49.9 ) - [link](https://www.roku.com/products/streaming-stick)
+        * ~~Microsoft Wireless Display Adapter 2014 ( $59.96 ) - [link](https://www.blognone.com/node/60774)~~
+        * Microsoft Wireless Display Adapter 2016 ( $49.95 ) - [link](https://www.blognone.com/node/78037)
 
-* airplay ( apple )
+* airplay ( apple ) - $0
   * iOS device/Mac --> Apple TV
   * support mirror mode
   * make connection via same network / peer to peer
 
-* chromecast ( google )
-  * ...
+* chromecast ( google ) - $35
+  * cast device content to tv and use device as remote-control - [youtube](https://www.youtube.com/watch?v=HJG2w3IBLjM&feature=youtu.be)
+  * cast websites from your laptop - [youtube](https://youtu.be/IVcV6ydveGs)
+  * mirror device screen - [youtube](https://youtu.be/7mP7QRtzsnE)
 
 ***
 
-http://www.pocket-lint.com/news/133437-miracast-explained-how-is-it-different-from-chromecast-and-airplay
+* http://www.pocket-lint.com/news/133437-miracast-explained-how-is-it-different-from-chromecast-and-airplay
+* http://www.wi-fi.org/discover-wi-fi/wi-fi-certified-miracast
+* http://www.apple.com/ios/what-is/
+* https://www.google.com/intl/th_th/chromecast/tv/
