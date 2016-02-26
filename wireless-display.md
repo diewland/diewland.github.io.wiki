@@ -21,6 +21,7 @@
   * make connection via same network / peer to peer
 
 * chromecast ( google )
+  * ...
 
 ***
 
