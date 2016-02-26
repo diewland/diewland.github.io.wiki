@@ -1,11 +1,12 @@
 * miracast
-  * act like wireless HDMI cable
+  * clone mobile screen ( with sound ) to television
+  * Wi-Fi Direct, connect peer to peer WITHOUT home wifi network
   * industry-wide standard
-  * Wi-Fi Direct, connect peer to peer WITHOUT wireless router
   * [youtube](https://www.youtube.com/watch?v=6F_wyyZg5sI)
 
 * chromecast ( google )
 * airplay ( apple )
+* microsoft wireless display ( m$ )
 
 ***
 
