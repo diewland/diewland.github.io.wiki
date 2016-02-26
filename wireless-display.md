@@ -2,11 +2,14 @@
   * clone mobile screen ( with sound ) to television
   * Wi-Fi Direct, connect peer to peer WITHOUT home wifi network
   * industry-wide standard
-  * manufacturers miracast name
-    * LG --> SmartShare
-    * Samsung --> AllShare Cast
-    * Sony --> Screen mirroring
-    * Panasonic --> Display mirroring
+  * source tier
+    * Windows 8.1+
+    * android 4.2+
+      * LG --> SmartShare
+      * Samsung --> AllShare Cast
+      * Sony --> Screen mirroring
+      * Panasonic --> Display mirroring
+  * display tier
 
 * airplay ( apple )
   * iOS device/Mac --> Apple TV
