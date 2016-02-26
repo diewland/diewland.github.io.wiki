@@ -10,6 +10,10 @@
       * Sony --> Screen mirroring
       * Panasonic --> Display mirroring
   * display tier
+      * TV ( bundle miracast )
+      * streaming stick
+        * Roku Streaming Stick ( 49.9 $ ) - [link](https://www.roku.com/products/streaming-stick)
+        * Microsoft Wireless Display Adapter ( 59.9 $ ) - [link](https://www.microsoft.com/accessories/en-us/products/adapters/microsoft-wireless-display-adapter/cg4-00001)
 
 * airplay ( apple )
   * iOS device/Mac --> Apple TV
@@ -17,8 +21,6 @@
   * make connection via same network / peer to peer
 
 * chromecast ( google )
-
-* microsoft wireless display ( microsoft )
 
 ***
 
