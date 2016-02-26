@@ -8,4 +8,4 @@
 
 ***
 
-http://www.pocket-lint.com/news/133437-miracast-explained-how-is-it-different-from-chromecast-and-airplay
+[miracast-explained-how-is-it-different-from-chromecast-and-airplay](http://www.pocket-lint.com/news/133437-miracast-explained-how-is-it-different-from-chromecast-and-airplay)
