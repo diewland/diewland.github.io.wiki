@@ -33,3 +33,4 @@
 * http://www.wi-fi.org/discover-wi-fi/wi-fi-certified-miracast
 * http://www.apple.com/ios/what-is/
 * https://www.google.com/intl/th_th/chromecast/tv/
+* http://www.notebookreview.com/feature/screen-casting-101-the-wired-and-wireless-ways-to-share-displays-2015-update/
