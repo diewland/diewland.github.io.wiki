@@ -13,6 +13,7 @@
       * TV ( bundled miracast )
       * streaming stick
         * Roku Streaming Stick ( $49.9 ) - [link](https://www.roku.com/products/streaming-stick)
+        * Belkin Video Adapter ( $59.99 ) - [link](http://www.belkin.com/us/p/P-F7D7501/)
         * ~~Microsoft Wireless Display Adapter 2014 ( $59.96 ) - [link](https://www.blognone.com/node/60774)~~
         * Microsoft Wireless Display Adapter 2016 ( $49.95 ) - [link](https://www.blognone.com/node/78037)
 
