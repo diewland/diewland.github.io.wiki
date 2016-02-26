@@ -1,6 +1,7 @@
 * miracast
-  * mirror contents of mobile screen to television
+  * act like wireless HDMI cable
   * industry-wide standard
+  * Wi-Fi Direct, connect peer to peer w/o wireless router
   * [youtube](https://www.youtube.com/watch?v=6F_wyyZg5sI)
 
 * chromecast ( google )
@@ -8,4 +9,4 @@
 
 ***
 
-[miracast-explained-how-is-it-different-from-chromecast-and-airplay](http://www.pocket-lint.com/news/133437-miracast-explained-how-is-it-different-from-chromecast-and-airplay)
+http://www.pocket-lint.com/news/133437-miracast-explained-how-is-it-different-from-chromecast-and-airplay
