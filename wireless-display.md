@@ -1,12 +1,22 @@
-* miracast
+* miracast ( Wi-Fi Alliance )
   * clone mobile screen ( with sound ) to television
   * Wi-Fi Direct, connect peer to peer WITHOUT home wifi network
   * industry-wide standard
+  * manufacturers miracast name
+    * LG --> SmartShare
+    * Samsung --> AllShare Cast
+    * Sony --> Screen mirroring
+    * Panasonic --> Display mirroring
   * [youtube](https://www.youtube.com/watch?v=6F_wyyZg5sI)
 
-* chromecast ( google )
 * airplay ( apple )
-* microsoft wireless display ( m$ )
+  * iOS device/Mac --> Apple TV
+  * support mirror mode
+  * same network / peer to peer
+
+* chromecast ( google )
+
+* microsoft wireless display ( microsoft )
 
 ***
 
