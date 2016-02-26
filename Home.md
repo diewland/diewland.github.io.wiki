@@ -2,3 +2,4 @@
   * [wireless-display](https://github.com/diewland/diewland.github.io/wiki/wireless-display)
 * Configurations
   * [.tmux.conf](https://github.com/diewland/diewland.github.io/wiki/.tmux.conf)
+  * [.vimrc](https://github.com/diewland/diewland.github.io/wiki/.vimrc)
