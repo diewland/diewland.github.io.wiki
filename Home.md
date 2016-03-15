@@ -1,3 +1,6 @@
+* Showcases
+  * [fread](http://diewland.github.io/fread) - Feed reader
+  * [block](http://diewland.github.io/block) - Color block game
 * Topics
   * [wireless-display](https://github.com/diewland/diewland.github.io/wiki/wireless-display)
 * Configurations
