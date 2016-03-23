@@ -6,3 +6,4 @@
 * Configurations
   * [.tmux.conf](https://github.com/diewland/diewland.github.io/wiki/.tmux.conf)
   * [.vimrc](https://github.com/diewland/diewland.github.io/wiki/.vimrc)
+  * [decompile_apk.bat](https://github.com/diewland/diewland.github.io/wiki/decompile_apk.bat)
