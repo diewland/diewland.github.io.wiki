@@ -22,7 +22,7 @@
   * support mirror mode
   * make connection via same network / peer to peer
 
-* google cast ( google ) - $35
+* ~~chromecast~~ Google Cast ( google ) - $35
   * cast device content to tv and use device as remote-control - [youtube](https://www.youtube.com/watch?v=HJG2w3IBLjM&feature=youtu.be)
   * cast websites from your laptop - [youtube](https://youtu.be/IVcV6ydveGs)
   * mirror device screen - [youtube](https://youtu.be/7mP7QRtzsnE)
